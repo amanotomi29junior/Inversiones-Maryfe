@@ -1,0 +1,226 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inversiones Maryfe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">Inversiones Maryfe</div>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#catalogo">Ver catálogo</a>
+        <button class="cart-trigger" id="openCartBtn">
+          Carrito <span id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <span class="eyebrow">Papelería • Joyería • Peluches • Dulces • Globos</span>
+      <h1>Detalles hermosos para cada ocasión.</h1>
+      <p>
+        Una tienda variada, moderna y encantadora, creada para mostrar tus productos
+        de forma elegante y vender más rápido.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#catalogo">Explorar productos</a>
+        <a class="btn btn-secondary" href="https://wa.me/584000000000?text=Hola%20Inversiones%20Maryfe%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noreferrer">Pedir por WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="card-glow"></div>
+      <div class="card-inner">
+        <h3>Catálogo web premium</h3>
+        <p>Rosado y morado, limpio, elegante y preparado para vender.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="features">
+      <div class="feature">Productos variados</div>
+      <div class="feature">Buscador rápido</div>
+      <div class="feature">Carrito automático</div>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <div class="section-head">
+        <span>Categorías</span>
+        <h2>Todo en un solo lugar</h2>
+        <p>Busca, explora y encuentra el detalle perfecto sin perder tiempo.</p>
+      </div>
+
+      <div class="search-wrap">
+        <input id="searchInput" type="text" placeholder="Buscar productos, por ejemplo: peluches, dulces, cuadernos..." />
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="papeleria">Papelería</button>
+        <button class="filter-btn" data-filter="joyeria">Joyería</button>
+        <button class="filter-btn" data-filter="peluches">Peluches</button>
+        <button class="filter-btn" data-filter="dulces">Dulces</button>
+        <button class="filter-btn" data-filter="globos">Globos</button>
+      </div>
+
+      <div id="productGrid" class="grid">
+        <article class="product papeleria" data-category="papeleria" data-name="cuaderno premium" data-price="3.50">
+          <div class="product-top">
+            <span class="badge">Papelería</span>
+            <h3>Cuaderno Premium</h3>
+          </div>
+          <p>Cuaderno decorado ideal para clases o regalo.</p>
+          <div class="product-bottom">
+            <span class="price">$3.50</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product papeleria" data-category="papeleria" data-name="set escolar" data-price="6.00">
+          <div class="product-top">
+            <span class="badge">Papelería</span>
+            <h3>Set Escolar</h3>
+          </div>
+          <p>Incluye útiles básicos para estudiar con estilo.</p>
+          <div class="product-bottom">
+            <span class="price">$6.00</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product joyeria" data-category="joyeria" data-name="aretes elegantes" data-price="5.00">
+          <div class="product-top">
+            <span class="badge">Joyería</span>
+            <h3>Aretes Elegantes</h3>
+          </div>
+          <p>Accesorios delicados para ocasiones especiales.</p>
+          <div class="product-bottom">
+            <span class="price">$5.00</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product joyeria" data-category="joyeria" data-name="pulsera fashion" data-price="4.25">
+          <div class="product-top">
+            <span class="badge">Joyería</span>
+            <h3>Pulsera Fashion</h3>
+          </div>
+          <p>Diseño moderno, lindo y combinable con todo.</p>
+          <div class="product-bottom">
+            <span class="price">$4.25</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product peluches" data-category="peluches" data-name="oso tierno" data-price="9.99">
+          <div class="product-top">
+            <span class="badge">Peluches</span>
+            <h3>Oso Tierno</h3>
+          </div>
+          <p>Un detalle suave y adorable para regalar.</p>
+          <div class="product-bottom">
+            <span class="price">$9.99</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product peluches" data-category="peluches" data-name="peluche corazon" data-price="12.00">
+          <div class="product-top">
+            <span class="badge">Peluches</span>
+            <h3>Peluche Corazón</h3>
+          </div>
+          <p>Perfecto para fechas especiales y sorpresas.</p>
+          <div class="product-bottom">
+            <span class="price">$12.00</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product dulces" data-category="dulces" data-name="combo dulce" data-price="4.75">
+          <div class="product-top">
+            <span class="badge">Dulces</span>
+            <h3>Combo Dulce</h3>
+          </div>
+          <p>Variedad de golosinas para consentir a alguien.</p>
+          <div class="product-bottom">
+            <span class="price">$4.75</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product dulces" data-category="dulces" data-name="caja de chocolates" data-price="7.20">
+          <div class="product-top">
+            <span class="badge">Dulces</span>
+            <h3>Caja de Chocolates</h3>
+          </div>
+          <p>Un clásico elegante para regalar con cariño.</p>
+          <div class="product-bottom">
+            <span class="price">$7.20</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product globos" data-category="globos" data-name="arreglo sorpresa" data-price="15.00">
+          <div class="product-top">
+            <span class="badge">Globos</span>
+            <h3>Arreglo Sorpresa</h3>
+          </div>
+          <p>Decoración llamativa para cumpleaños y fechas únicas.</p>
+          <div class="product-bottom">
+            <span class="price">$15.00</span>
+            <button class="add-cart">Agregar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about">
+      <div>
+        <span>Sobre Maryfe</span>
+        <h2>Una tienda con variedad y encanto.</h2>
+      </div>
+      <p>
+        Ideal para mostrar productos en una experiencia visual suave, femenina y profesional.
+        Pensada para convertir visitas en pedidos.
+      </p>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" id="floatingWhatsapp" href="https://wa.me/584248451698?text=Hola%20quiero%20informaci%C3%B3n%20de%20Inversiones%20Maryfe" target="_blank" rel="noreferrer">WhatsApp</a>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-head">
+      <h3>Tu carrito</h3>
+      <button id="closeCartBtn">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-summary">
+      <div class="summary-row"><span>Productos</span><strong id="cartItemsCount">0</strong></div>
+      <div class="summary-row"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+    </div>
+
+    <div class="cart-actions">
+      <button class="clear-btn" id="clearCartBtn">Vaciar carrito</button>
+      <button class="checkout-btn" id="checkoutBtn">Enviar pedido por WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer">
+    <p>Inversiones Maryfe · Rosado y morado · Catálogo web premium</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
